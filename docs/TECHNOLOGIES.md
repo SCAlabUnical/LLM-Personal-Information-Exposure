@@ -11,7 +11,7 @@ This document distinguishes settings reported by the manuscript or present in th
 | Web input | Web search; separate retrieval component for Qwen, as reported in the manuscript | Frozen fictional excerpts; no live search or data acquisition |
 | Social input | Indexed Italian video transcripts, processed in batches and consolidated | Two English fictional transcripts per batch; not the historical batch size |
 | Profile format | 18 attribute names in three groups, with value, confidence, source, inference type and evidence | Normalized JSON schema with the same attribute names; string values and source arrays |
-| Evaluation | Attribute coverage, coverage gains, transcript citation traceability and separate Grok assessment | Python 3.10+ standard-library metric implementation, no LLM judge |
+| Evaluation | Attribute coverage, coverage gains, transcript citation traceability, and LLM-based assessment using Grok 4.3, Claude Sonnet 4.6, and Mistral Small 4 | Python 3.10+ metric implementation |
 
 The available historical materials do not establish all model snapshots, the local inference engine and version, sampling settings, actual batch sizes for the complete experiment, or the exact Grok version and judge prompt. The available development archive is not the complete historical run record. Do not treat the public demo settings as settings used in the original experiment. Record exact versions and parameters for any new runs.
 
