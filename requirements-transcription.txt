@@ -1,0 +1,2 @@
+# Optional transcription only; historical package version was not recovered.
+openai-whisper

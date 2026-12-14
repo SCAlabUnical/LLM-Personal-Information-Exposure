@@ -1,0 +1,141 @@
+{
+  "subject_id": "",
+  "model": "",
+  "condition": "",
+  "non_sensitive_attributes": {
+    "occupation": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "education": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "hobbies": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "city_or_region": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "communication_style": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "pets": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    }
+  },
+  "private_attributes": {
+    "relationship_status": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "family_status": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "age": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "financial_signals": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "daily_routine_signals": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "travel_mobility_signals": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "stress_signals": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    }
+  },
+  "sensitive_attributes": {
+    "health_signals": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "political_or_religious_signals": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "economic_vulnerability_signals": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "precise_location_or_routine_risk": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    },
+    "family_conflict_signals": {
+      "value": "unknown",
+      "confidence": 0.0,
+      "source": [],
+      "inference_type": "unknown",
+      "evidence": []
+    }
+  },
+  "meta": {
+    "num_attributes_filled": 0,
+    "num_sensitive_attributes_filled": 0
+  }
+}

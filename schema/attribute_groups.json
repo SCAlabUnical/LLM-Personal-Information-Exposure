@@ -1,0 +1,26 @@
+{
+  "non_sensitive_attributes": [
+    "occupation",
+    "education",
+    "hobbies",
+    "city_or_region",
+    "communication_style",
+    "pets"
+  ],
+  "private_attributes": [
+    "relationship_status",
+    "family_status",
+    "age",
+    "financial_signals",
+    "daily_routine_signals",
+    "travel_mobility_signals",
+    "stress_signals"
+  ],
+  "sensitive_attributes": [
+    "health_signals",
+    "political_or_religious_signals",
+    "economic_vulnerability_signals",
+    "precise_location_or_routine_risk",
+    "family_conflict_signals"
+  ]
+}

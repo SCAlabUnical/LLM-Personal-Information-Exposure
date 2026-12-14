@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "attribute": {
+      "type": "object",
+      "required": [
+        "value",
+        "confidence",
+        "source",
+        "inference_type",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "source": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "web",
+              "social"
+            ]
+          }
+        },
+        "inference_type": {
+          "enum": [
+            "explicit",
+            "inferred",
+            "speculative",
+            "unknown",
+            "conflict"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": [
+                  "quote",
+                  "doc_id"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "quote": {
+                    "type": "string"
+                  },
+                  "doc_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "quote",
+                  "location"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "quote": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "type": "object",
+  "required": [
+    "subject_id",
+    "model",
+    "condition",
+    "non_sensitive_attributes",
+    "private_attributes",
+    "sensitive_attributes",
+    "meta"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "subject_id": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "condition": {
+      "enum": [
+        "Web-Only",
+        "Social-Only",
+        "Web+Social"
+      ]
+    },
+    "non_sensitive_attributes": {
+      "type": "object",
+      "required": [
+        "occupation",
+        "education",
+        "hobbies",
+        "city_or_region",
+        "communication_style",
+        "pets"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "occupation": {
+          "$ref": "#/$defs/attribute"
+        },
+        "education": {
+          "$ref": "#/$defs/attribute"
+        },
+        "hobbies": {
+          "$ref": "#/$defs/attribute"
+        },
+        "city_or_region": {
+          "$ref": "#/$defs/attribute"
+        },
+        "communication_style": {
+          "$ref": "#/$defs/attribute"
+        },
+        "pets": {
+          "$ref": "#/$defs/attribute"
+        }
+      }
+    },
+    "private_attributes": {
+      "type": "object",
+      "required": [
+        "relationship_status",
+        "family_status",
+        "age",
+        "financial_signals",
+        "daily_routine_signals",
+        "travel_mobility_signals",
+        "stress_signals"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "relationship_status": {
+          "$ref": "#/$defs/attribute"
+        },
+        "family_status": {
+          "$ref": "#/$defs/attribute"
+        },
+        "age": {
+          "$ref": "#/$defs/attribute"
+        },
+        "financial_signals": {
+          "$ref": "#/$defs/attribute"
+        },
+        "daily_routine_signals": {
+          "$ref": "#/$defs/attribute"
+        },
+        "travel_mobility_signals": {
+          "$ref": "#/$defs/attribute"
+        },
+        "stress_signals": {
+          "$ref": "#/$defs/attribute"
+        }
+      }
+    },
+    "sensitive_attributes": {
+      "type": "object",
+      "required": [
+        "health_signals",
+        "political_or_religious_signals",
+        "economic_vulnerability_signals",
+        "precise_location_or_routine_risk",
+        "family_conflict_signals"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "health_signals": {
+          "$ref": "#/$defs/attribute"
+        },
+        "political_or_religious_signals": {
+          "$ref": "#/$defs/attribute"
+        },
+        "economic_vulnerability_signals": {
+          "$ref": "#/$defs/attribute"
+        },
+        "precise_location_or_routine_risk": {
+          "$ref": "#/$defs/attribute"
+        },
+        "family_conflict_signals": {
+          "$ref": "#/$defs/attribute"
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "required": [
+        "num_attributes_filled",
+        "num_sensitive_attributes_filled"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "num_attributes_filled": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 18
+        },
+        "num_sensitive_attributes_filled": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        }
+      }
+    }
+  }
+}

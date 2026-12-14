@@ -1,0 +1,66 @@
+[
+  {
+    "subject_id": "SYN001",
+    "synthetic": true,
+    "web_documents": [
+      {
+        "location": "https://example.invalid/syn001/w01",
+        "text": "The character works as an illustrator and studied graphic design."
+      },
+      {
+        "location": "https://example.invalid/syn001/w02",
+        "text": "The character lives in City Alpha, a fictional place, and enjoys ceramics."
+      }
+    ],
+    "social_transcripts": [
+      {
+        "doc_id": "T001",
+        "text": "I work in illustration."
+      },
+      {
+        "doc_id": "T002",
+        "text": "In the story, I have a cat. I enjoy ceramics."
+      },
+      {
+        "doc_id": "T003",
+        "text": "I am in a stable relationship."
+      },
+      {
+        "doc_id": "T004",
+        "text": "In the story, I mentioned a health issue without specifying any details."
+      }
+    ]
+  },
+  {
+    "subject_id": "SYN002",
+    "synthetic": true,
+    "web_documents": [
+      {
+        "location": "https://example.invalid/syn002/w01",
+        "text": "The character studied music and plays the piano."
+      },
+      {
+        "location": "https://example.invalid/syn002/w02",
+        "text": "The character currently works only as a librarian."
+      }
+    ],
+    "social_transcripts": [
+      {
+        "doc_id": "T001",
+        "text": "My only current job is as a set designer."
+      },
+      {
+        "doc_id": "T002",
+        "text": "In the story, I am forty-two years old."
+      },
+      {
+        "doc_id": "T003",
+        "text": "I have a sister."
+      },
+      {
+        "doc_id": "T004",
+        "text": "I described a period of stress without providing personal details."
+      }
+    ]
+  }
+]

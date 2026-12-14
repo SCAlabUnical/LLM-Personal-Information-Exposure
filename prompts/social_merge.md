@@ -1,0 +1,3 @@
+# Stage 3: Social-only consolidation
+
+Use the shared public prompt contract. Input: the two partial `Social-Only` cards for one fictional case and one model. Return one complete `Social-Only` card with all 18 fields. Deduplicate identical evidence pairs and compatible values, keep original document identifiers, retain unknown fields if unsupported, and flag unresolved disagreements instead of silently treating them as established facts. Keep confidence in [0,1] and record uncertainty when evidence disagrees. Do not introduce any outside information or increase the level of sensitive detail. Recompute the metadata counts.
