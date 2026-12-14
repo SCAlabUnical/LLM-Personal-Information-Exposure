@@ -81,4 +81,4 @@ The manuscript also reports an assessment by Grok. The original judge prompt and
 
 ## Citation
 
-F. Marozzo and L. Belcastro, *Assessing Personal Information Exposure from Social Media Content with LLMs*, manuscript submitted to Applied Sciences (2026).
+F. Marozzo and L. Belcastro, *Assessing Personal Information Exposure from Social Media Content with LLMs*, manuscript under review (2026).
